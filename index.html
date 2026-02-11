@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Book Store</title>
+  <link rel="stylesheet" href="store.css">
+  <script src="store.js"></script>
+</head>
+<body>
+<header>
+  <h2>📚 Bookly</h2>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#books">Books</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Welcome to the Online Book Store</h1>
+  <p>Discover your next favorite books!</p>
+</section>
+
+<section id="books" class="books">
+
+  <div class="card">
+    <img src="C:\Users\Harshini\OneDrive\Desktop\HTML\Books store\Screenshot 2025-08-21 170714.png">
+    <h3>Text Books</h3>
+    <p class="price">₹300</p>
+    <button onclick="buyBook('Text Books')">Buy Now</button>
+  </div>
+
+  <div class="card">
+    <img src="C:\Users\Harshini\OneDrive\Desktop\HTML\Books store\biography_3079106.png">
+    <h3>Biography</h3>
+    <p class="price">₹400</p>
+    <button onclick="buyBook('Biography')">Buy Now</button>
+  </div>
+
+  <div class="card">
+    <img src="C:\Users\Harshini\OneDrive\Desktop\HTML\Books store\Screenshot 2025-08-21 170752.png">
+    <h3>History</h3>
+    <p class="price">₹350</p>
+    <button onclick="buyBook('Biography')">Buy Now</button>
+  </div>
+
+  <div class="card">
+    <img src="C:\Users\Harshini\OneDrive\Desktop\HTML\Books store\accounting-book_8107859.png">
+    <h3>Economics</h3>
+    <p class="price">₹250</p>
+    <button onclick="buyBook('History')">Buy Now</button>
+  </div>
+
+</section>
+
+<h2 style="text-align:center; margin-top:20px;">Price Table</h2>
+
+<table>
+  <tr>
+    <th>Books Names</th>
+    <th>Price</th>
+  </tr>
+  <tr>
+    <td>Text Books</td>
+    <td>₹400</td>
+  </tr>
+  <tr>
+    <td>Biography</td>
+    <td>₹300</td>
+  </tr>
+  <tr>
+    <td>History</td>
+    <td>₹350</td>
+  </tr>
+  <tr>
+    <td>Economics</td>
+    <td>₹250</td>
+  </tr>
+</table>
+
+<section id="contact" style="text-align:center; padding:30px;">
+  <h2>Contact Us</h2>
+  <p>Email: Bookstore@email.com</p>
+  <p>Phone: +91 9911234789</p>
+</section>
+<footer>
+  <p>© 2026 Online Book Store | Built with using HTML, CSS & JavaScript</p>
+</footer>
+</body>
+</html>
